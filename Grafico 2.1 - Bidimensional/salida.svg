@@ -1,0 +1,306 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<svg width="900"
+     height="470"
+     xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .tick-label { font-family: sans-serif; fill: #333; }
+    .axis-line, .tick-line { stroke: #ddd; }
+    .grid-line { stroke: #e6e6e6; }
+    text { font-family: sans-serif; }
+  </style>
+
+  <text x="450.0"
+        y="26"
+        text-anchor="middle"
+        font-size="20">Proporcion de participacion por genero a lo largo del tiempo</text>
+
+  <g transform="translate(120,30)">
+    <g transform="translate(0, 320)">
+      <!-- axis orientation=bottom range=[60,520] ticks=4 -->
+  <g class="axis axis-bottom" transform="translate(0, 0)">
+    <line class="axis-line" x1="60" y1="0" x2="520" y2="0" stroke="currentColor" stroke-width="1"/>
+    <g class="tick" transform="translate(60.66, 0)">
+      <line class="tick-line" x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="0" y="9" text-anchor="middle" dominant-baseline="hanging" dy="0.15em" >1896</text>
+    </g>
+    <g class="tick" transform="translate(192.09, 0)">
+      <line class="tick-line" x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="0" y="9" text-anchor="middle" dominant-baseline="hanging" dy="0.15em" >1936</text>
+    </g>
+    <g class="tick" transform="translate(323.51, 0)">
+      <line class="tick-line" x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="0" y="9" text-anchor="middle" dominant-baseline="hanging" dy="0.15em" >1984</text>
+    </g>
+    <g class="tick" transform="translate(454.94, 0)">
+      <line class="tick-line" x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="0" y="9" text-anchor="middle" dominant-baseline="hanging" dy="0.15em" >2008</text>
+    </g>
+  </g>
+
+    </g>
+
+    <g transform="translate(60, 0)">
+      <!-- axis orientation=left range=[320,50] ticks=5 -->
+  <g class="axis axis-left" transform="translate(0, 0)">
+    <line class="axis-line" x1="0" y1="320" x2="0" y2="50" stroke="currentColor" stroke-width="1"/>
+    <g class="tick" transform="translate(0, 320)">
+      <line class="tick-line" x1="-6" y1="0" x2="0" y2="0" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="-9" y="0" text-anchor="end" dominant-baseline="central" >0</text>
+      <line class="grid-line" x1="0" y1="0" x2="500" y2="0" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4,4"/>
+    </g>
+    <g class="tick" transform="translate(0, 252.50)">
+      <line class="tick-line" x1="-6" y1="0" x2="0" y2="0" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="-9" y="0" text-anchor="end" dominant-baseline="central" >25</text>
+      <line class="grid-line" x1="0" y1="0" x2="500" y2="0" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4,4"/>
+    </g>
+    <g class="tick" transform="translate(0, 185)">
+      <line class="tick-line" x1="-6" y1="0" x2="0" y2="0" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="-9" y="0" text-anchor="end" dominant-baseline="central" >50</text>
+      <line class="grid-line" x1="0" y1="0" x2="500" y2="0" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4,4"/>
+    </g>
+    <g class="tick" transform="translate(0, 117.50)">
+      <line class="tick-line" x1="-6" y1="0" x2="0" y2="0" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="-9" y="0" text-anchor="end" dominant-baseline="central" >75</text>
+      <line class="grid-line" x1="0" y1="0" x2="500" y2="0" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4,4"/>
+    </g>
+    <g class="tick" transform="translate(0, 50)">
+      <line class="tick-line" x1="-6" y1="0" x2="0" y2="0" stroke="currentColor" stroke-width="1"/>
+      <text class="tick-label" x="-9" y="0" text-anchor="end" dominant-baseline="central" >100</text>
+      <line class="grid-line" x1="0" y1="0" x2="500" y2="0" stroke="#e0e0e0" stroke-width="1" stroke-dasharray="4,4"/>
+    </g>
+  </g>
+
+    </g>
+
+    <path d="M 66.5714 320 Q 73.1429 320 79.7143 315.398 C 81.9048 315.398 91.7619 316.679 92.8571 316.679 C 95.0476 316.679 104.905 318.286 106 318.286 C 108.19 318.286 118.048 315.908 119.143 315.908 C 121.333 315.908 131.19 314.186 132.286 314.186 C 134.476 314.186 144.333 311.57 145.429 311.57 C 147.619 311.57 157.476 307.622 158.571 307.622 C 160.762 307.622 170.619 298.832 171.714 298.832 C 173.905 298.832 183.762 290 184.857 290 C 187.048 290 196.905 299.972 198 299.972 C 200.19 299.972 210.048 292.531 211.143 292.531 C 213.333 292.531 223.19 271.47 224.286 271.47 C 226.476 271.47 236.333 272.202 237.429 272.202 C 239.619 272.202 249.476 269.421 250.571 269.421 C 252.762 269.421 262.619 270.101 263.714 270.101 C 265.905 270.101 275.762 263.496 276.857 263.496 C 279.048 263.496 288.905 261.119 290 261.119 C 292.19 261.119 302.048 253.001 303.143 253.001 C 305.333 253.001 315.19 253.958 316.286 253.958 C 318.476 253.958 328.333 250.496 329.429 250.496 C 331.619 250.496 341.476 242.308 342.571 242.308 C 344.762 242.308 354.619 234.82 355.714 234.82 C 357.905 234.82 367.762 225.585 368.857 225.585 C 371.048 225.585 380.905 221.875 382 221.875 C 384.19 221.875 394.048 216.344 395.143 216.344 C 397.333 216.344 407.19 213.903 408.286 213.903 C 410.476 213.903 420.333 216.048 421.429 216.048 C 423.619 216.048 433.476 208.61 434.571 208.61 C 436.762 208.61 446.619 211.741 447.714 211.741 C 449.905 211.741 459.762 204.552 460.857 204.552 C 463.048 204.552 472.905 206.713 474 206.713 C 476.19 206.713 486.048 198.479 487.143 198.479 C 489.333 198.479 499.19 208.323 500.286 208.323 C 502.476 208.323 512.333 197.249 513.429 197.249"
+          stroke="#ff6f69" stroke-width="3" fill="none"/>
+    <path d="M 66.5714 50 Q 73.1429 50 79.7143 54.6023 C 81.9048 54.6023 91.7619 53.3205 92.8571 53.3205 C 95.0476 53.3205 104.905 51.7138 106 51.7138 C 108.19 51.7138 118.048 54.0922 119.143 54.0922 C 121.333 54.0922 131.19 55.8144 132.286 55.8144 C 134.476 55.8144 144.333 58.4296 145.429 58.4296 C 147.619 58.4296 157.476 62.3784 158.571 62.3784 C 160.762 62.3784 170.619 71.1679 171.714 71.1679 C 173.905 71.1679 183.762 80 184.857 80 C 187.048 80 196.905 70.0284 198 70.0284 C 200.19 70.0284 210.048 77.4693 211.143 77.4693 C 213.333 77.4693 223.19 98.5296 224.286 98.5296 C 226.476 98.5296 236.333 97.7976 237.429 97.7976 C 239.619 97.7976 249.476 100.579 250.571 100.579 C 252.762 100.579 262.619 99.8987 263.714 99.8987 C 265.905 99.8987 275.762 106.504 276.857 106.504 C 279.048 106.504 288.905 108.881 290 108.881 C 292.19 108.881 302.048 116.999 303.143 116.999 C 305.333 116.999 315.19 116.042 316.286 116.042 C 318.476 116.042 328.333 119.504 329.429 119.504 C 331.619 119.504 341.476 127.692 342.571 127.692 C 344.762 127.692 354.619 135.18 355.714 135.18 C 357.905 135.18 367.762 144.415 368.857 144.415 C 371.048 144.415 380.905 148.125 382 148.125 C 384.19 148.125 394.048 153.656 395.143 153.656 C 397.333 153.656 407.19 156.097 408.286 156.097 C 410.476 156.097 420.333 153.952 421.429 153.952 C 423.619 153.952 433.476 161.39 434.571 161.39 C 436.762 161.39 446.619 158.259 447.714 158.259 C 449.905 158.259 459.762 165.448 460.857 165.448 C 463.048 165.448 472.905 163.287 474 163.287 C 476.19 163.287 486.048 171.521 487.143 171.521 C 489.333 171.521 499.19 161.677 500.286 161.677 C 502.476 161.677 512.333 172.751 513.429 172.751"
+          stroke="#08b4ba" stroke-width="3" fill="none"/>
+
+    <text x="290.0" y="375" text-anchor="middle">Anio</text>
+
+    <text x="-45" y="185.0" text-anchor="middle" >Porcentaje (%)</text>
+
+    <g transform="translate(570, 35)">
+      <text x="0" y="0">Sexo</text>
+      <line x1="0" y1="20" x2="30" y2="20" stroke="#ff6f69" stroke-width="3"/>
+      <text x="38" y="24">F</text>
+      <line x1="0" y1="50" x2="30" y2="50" stroke="#08b4ba" stroke-width="3"/>
+      <text x="38" y="54">M</text>
+    </g>
+  </g>
+</svg>
