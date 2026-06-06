@@ -9,7 +9,7 @@
 Profesor: Armando Arce Orozco
 
 ## Enlace a Página Web
-* [Project 2 - Olympic Data Visualizations](https://gistvis.netlify.app/?id=7bf14e68bffe129f53d79c6d9a27f975)
+* [Proyecto 2 - Visualizacion de la Información](https://jbravoq03.github.io/Pry02_InfoVis_Web/)
 
 ## Introducción
 
